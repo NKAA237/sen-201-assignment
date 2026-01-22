@@ -1,3 +1,6 @@
+NAME: CHUKWUMA MICHAEL NKACHUKWU
+MATRIC: 24/15970
+DEPARTMENT: CYBERSECURITY
 # ================================
 # Student Enrollment System
 # ================================
@@ -71,3 +74,4 @@ enroll_student("E001", "S001", "C101", "Fall 2025")
 enroll_student("E002", "S002", "C102", "Fall 2025")
 
 view_enrollments()
+
